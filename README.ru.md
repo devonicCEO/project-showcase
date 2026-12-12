@@ -1,56 +1,63 @@
-<img src="assets/Project Showcase.png" align="center" width=100%>
+<p align="center"><sub><a href="README.md">English</a> · <a href="README.tr.md">Türkçe</a> · <b>Русский</b> · <a href="README.tk.md">Türkmençe</a> · <a href="README.zh.md">中文</a> · <a href="README.ar.md">العربية</a></sub></p>
 
-Это русская версия. Используйте её для перехода к основным репозиториям.
+<h1 align="center">Витрина проектов</h1>
 
-## Визуальная структура
+<p align="center">Все мои публичные проекты в одном месте: веб-интерфейсы, инструменты на Python и утилиты для безопасности. Каждая карточка ведёт в репозиторий с собственным README.</p>
 
-<div align="start" width=100%>
-	<a href="https://github.com/devonicCEO/frontend-projects/">
-		<img src="assets/btns/Frontend Procects.png" width=50%>
-	</a>
-	<img src="assets/frontend projects cards (1).png" width=40% align="top">
-	<p>-----------------------------------------------------------------</p>
-	<br>
+## 🌐 Веб и UI
 
-<a href="https://github.com/devonicCEO/cyber-security-tools">
-    	<img src="assets/btns/Cyber-Security.png" width=50% align="top">
-    </a>
-    <img src="assets/cyber-security-card.png" width=40% align="top">
-    <p>-----------------------------------------------------------------</p>
-    <br>
-<!-- 
-<a href="#ios-apps">
-    	<img src="assets/btns/Frontend Procects.png" width=50% align="top">
-    </a>
-    <img src="assets/frontend projects cards (1).png" width=40% align="top"> -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/frontend-projects"><img src="https://raw.githubusercontent.com/devonicCEO/frontend-projects/main/Recipe-Single-Page/preview.jpg" alt="frontend-projects"></a><br>
+      <a href="https://github.com/devonicCEO/frontend-projects"><b>frontend-projects</b></a><br>
+      <sub>Адаптивные страницы и задачи Frontend Mentor с живыми демо</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/ui-components"><img src="https://raw.githubusercontent.com/devonicCEO/ui-components/main/cards/faq_accordion/preview.jpg" alt="ui-components"></a><br>
+      <a href="https://github.com/devonicCEO/ui-components"><b>ui-components</b></a><br>
+      <sub>Переиспользуемые карточки и аккордеоны на HTML, CSS и JavaScript</sub>
+    </td>
+  </tr>
+</table>
 
-</div>
+## 🐍 Python
 
-## Основные репозитории
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/Python-Projects"><b>Python-Projects</b></a><br>
+      <sub>CodeSnap, Telegram-бот, управление громкостью жестами и VPN-инструмент на прокси</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/Sound_Video"><b>Sound_Video</b></a><br>
+      <sub>Анимированный вывод текста песен в терминале и в Tkinter GUI</sub>
+    </td>
+  </tr>
+</table>
 
-### Frontend Projects
+## 🔐 Кибербезопасность
 
-Интерфейсы, лендинги и UI-работы.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/cyber-security-tools"><img src="https://raw.githubusercontent.com/devonicCEO/cyber-security-tools/main/port-scanner/preview-1.png" alt="cyber-security-tools"></a><br>
+      <a href="https://github.com/devonicCEO/cyber-security-tools"><b>cyber-security-tools</b></a><br>
+      <sub>Сканер портов и другие инструменты для разрешённого тестирования</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/Devonic-Sentinel"><b>Devonic-Sentinel</b></a><br>
+      <sub>Терминальная панель с живой телеметрией системы и сети</sub>
+    </td>
+  </tr>
+</table>
 
-- [Frontend Projects Repo](https://github.com/YOUR-USERNAME/frontend-projects)
-- [Repo README](https://github.com/devonicCEO/frontend-projects#readme)
+## 🚀 Живые демо
 
+- [Recipe Single Page](https://fp-recipe-single-1445c.web.app/)
+- [Results Summary](https://fp-results-summary.web.app/)
+- [Social Links Profile](https://fp-social-links-1445c.web.app/)
+- [Static Portfolio](https://fp-statik-portfolio-1445c.web.app/)
+- [FAQ Accordion](https://faq-acardion.web.app/)
 
-### Cyber Security Tools Projects
-
-Инструменты кибербезопасности, написанные на Python.
-
-- [Cyber Security Tools Projects Repo](https://github.com/devonicCEO/cyber-security-tools)
-- [Repo README](https://github.com/devonicCEO/cyber-security-tools#readme)
-
-### Python Projects
-
-Python ile yazılmış projeleri burada bulabilirsiniz.
-
-- [iOS Apps Repo](https://github.com/devonicCEO/Python-Projects)
-- [Repo README](https://github.com/devonicCEO/Python-Projects#readme)
-
-<!-- ### Другие репозитории -->
-
-<!-- - [Design Systems Repo](https://github.com/YOUR-USERNAME/design-systems) -->
-<!-- - [Experiment Lab Repo](https://github.com/YOUR-USERNAME/experiment-lab) -->
+<p align="center"><a href="https://github.com/devonicCEO">Все мои работы — в моём профиле →</a></p>

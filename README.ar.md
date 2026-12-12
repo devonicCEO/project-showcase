@@ -1,55 +1,63 @@
-<img src="assets/Project Showcase.png" align="center" width=100%>
+<p align="center"><sub><a href="README.md">English</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ru.md">Русский</a> · <a href="README.tk.md">Türkmençe</a> · <a href="README.zh.md">中文</a> · <b>العربية</b></sub></p>
 
-هذه النسخة العربية. استخدمها للانتقال إلى المستودعات الأساسية.
+<h1 align="center">معرض المشاريع</h1>
 
-## البنية البصرية
+<p align="center">كل مشاريعي العامة في مكان واحد: واجهات ويب وأدوات بايثون وأدوات أمنية. كل بطاقة تنقلك إلى المستودع الخاص بها مع ملف README خاص.</p>
 
-<div align="start" width=100%>
-	<a href="https://github.com/devonicCEO/frontend-projects/">
-		<img src="assets/btns/Frontend Procects.png" width=50%>
-	</a>
-	<img src="assets/frontend projects cards (1).png" width=40% align="top">
-	<p>-----------------------------------------------------------------</p>
-	<br>
+## 🌐 الويب والواجهات
 
-<a href="https://github.com/devonicCEO/cyber-security-tools">
-    	<img src="assets/btns/Cyber-Security.png" width=50% align="top">
-    </a>
-    <img src="assets/cyber-security-card.png" width=40% align="top">
-    <p>-----------------------------------------------------------------</p>
-    <br>
-<!--
-<a href="#ios-apps">
-    	<img src="assets/btns/Frontend Procects.png" width=50% align="top">
-    </a>
-    <img src="assets/frontend projects cards (1).png" width=40% align="top"> -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/frontend-projects"><img src="https://raw.githubusercontent.com/devonicCEO/frontend-projects/main/Recipe-Single-Page/preview.jpg" alt="frontend-projects"></a><br>
+      <a href="https://github.com/devonicCEO/frontend-projects"><b>frontend-projects</b></a><br>
+      <sub>صفحات متجاوبة وتحديات Frontend Mentor مع عروض مباشرة</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/ui-components"><img src="https://raw.githubusercontent.com/devonicCEO/ui-components/main/cards/faq_accordion/preview.jpg" alt="ui-components"></a><br>
+      <a href="https://github.com/devonicCEO/ui-components"><b>ui-components</b></a><br>
+      <sub>بطاقات وقوائم قابلة لإعادة الاستخدام بـ HTML وCSS وJavaScript</sub>
+    </td>
+  </tr>
+</table>
 
-</div>
+## 🐍 بايثون
 
-## المستودعات الرئيسية
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/Python-Projects"><b>Python-Projects</b></a><br>
+      <sub>CodeSnap وبوت تيليجرام والتحكم بالصوت بحركات اليد وأداة VPN عبر البروكسي</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/Sound_Video"><b>Sound_Video</b></a><br>
+      <sub>عرض كلمات الأغاني بشكل متحرك في الطرفية وواجهة Tkinter</sub>
+    </td>
+  </tr>
+</table>
 
-### Frontend Projects
+## 🔐 الأمن السيبراني
 
-واجهات أمامية، صفحات هبوط، وأعمال UI.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/cyber-security-tools"><img src="https://raw.githubusercontent.com/devonicCEO/cyber-security-tools/main/port-scanner/preview-1.png" alt="cyber-security-tools"></a><br>
+      <a href="https://github.com/devonicCEO/cyber-security-tools"><b>cyber-security-tools</b></a><br>
+      <sub>ماسح منافذ وأدوات أخرى للاختبار المصرّح به</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/Devonic-Sentinel"><b>Devonic-Sentinel</b></a><br>
+      <sub>لوحة طرفية تعرض بيانات النظام والشبكة مباشرة</sub>
+    </td>
+  </tr>
+</table>
 
-- [Frontend Projects Repo](https://github.com/devonicCEO/frontend-projects/)
-- [Repo README](https://github.com/devonicCEO/frontend-projects#readme)
+## 🚀 عروض مباشرة
 
-### Cyber Security Tools Projects
+- [Recipe Single Page](https://fp-recipe-single-1445c.web.app/)
+- [Results Summary](https://fp-results-summary.web.app/)
+- [Social Links Profile](https://fp-social-links-1445c.web.app/)
+- [Static Portfolio](https://fp-statik-portfolio-1445c.web.app/)
+- [FAQ Accordion](https://faq-acardion.web.app/)
 
-أدوات الأمن السيبراني المكتوبة بلغة بايثون.
-
-- [Cyber Security Tools Projects Repo](https://github.com/devonicCEO/cyber-security-tools)
-- [Repo README](https://github.com/devonicCEO/cyber-security-tools#readme)
-
-### Python Projects
-
-Python ile yazılmış projeleri burada bulabilirsiniz.
-
-- [iOS Apps Repo](https://github.com/devonicCEO/Python-Projects)
-- [Repo README](https://github.com/devonicCEO/Python-Projects#readme)
-
-<!-- ### مستودعات أخرى -->
-
-<!-- - [Design Systems Repo](https://github.com/YOUR-USERNAME/design-systems) -->
-<!-- - [Experiment Lab Repo](https://github.com/YOUR-USERNAME/experiment-lab) -->
+<p align="center"><a href="https://github.com/devonicCEO">تابعني وشاهد كل أعمالي في ملفي الشخصي →</a></p>

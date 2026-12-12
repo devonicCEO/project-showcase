@@ -1,56 +1,63 @@
-<img src="assets/Project Showcase.png" align="center" width=100%>
+<p align="center"><sub><a href="README.md">English</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ru.md">Русский</a> · <b>Türkmençe</b> · <a href="README.zh.md">中文</a> · <a href="README.ar.md">العربية</a></sub></p>
 
-Bu sahypa türkmençe görnüşidir. Esasy repository-lere ugrukdyrmak üçin ulanylýar.
+<h1 align="center">Taslamalar sergisi</h1>
 
-## Wizuall gurluş
+<p align="center">Ähli açyk taslamalarym bir ýerde: web interfeýsler, Python gurallary we howpsuzlyk programmalary. Her kart öz README faýly bolan repository-ä alyp barýar.</p>
 
-<div align="start" width=100%>
-	<a href="https://github.com/devonicCEO/frontend-projects/">
-		<img src="assets/btns/Frontend Procects.png" width=50%>
-	</a>
-	<img src="assets/frontend projects cards (1).png" width=40% align="top">
-	<p>-----------------------------------------------------------------</p>
-	<br>
+## 🌐 Web & UI
 
-<a href="https://github.com/devonicCEO/cyber-security-tools">
-    	<img src="assets/btns/Cyber-Security.png" width=50% align="top">
-    </a>
-    <img src="assets/cyber-security-card.png" width=40% align="top">
-    <p>-----------------------------------------------------------------</p>
-    <br>
-<!-- 
-<a href="#ios-apps">
-    	<img src="assets/btns/Frontend Procects.png" width=50% align="top">
-    </a>
-    <img src="assets/frontend projects cards (1).png" width=40% align="top"> -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/frontend-projects"><img src="https://raw.githubusercontent.com/devonicCEO/frontend-projects/main/Recipe-Single-Page/preview.jpg" alt="frontend-projects"></a><br>
+      <a href="https://github.com/devonicCEO/frontend-projects"><b>frontend-projects</b></a><br>
+      <sub>Göni demoly responsive sahypalar we Frontend Mentor tabşyryklary</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/ui-components"><img src="https://raw.githubusercontent.com/devonicCEO/ui-components/main/cards/faq_accordion/preview.jpg" alt="ui-components"></a><br>
+      <a href="https://github.com/devonicCEO/ui-components"><b>ui-components</b></a><br>
+      <sub>HTML, CSS we JavaScript bilen gaýtadan ulanylýan kartlar we accordion-lar</sub>
+    </td>
+  </tr>
+</table>
 
-</div>
+## 🐍 Python
 
-## Esasy repolar
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/Python-Projects"><b>Python-Projects</b></a><br>
+      <sub>CodeSnap, Telegram boty, el hereketi bilen ses dolandyryşy we proxy esasly VPN guraly</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/Sound_Video"><b>Sound_Video</b></a><br>
+      <sub>Aýdym sözlerini terminalda we Tkinter GUI-de animasiýa bilen ýazýar</sub>
+    </td>
+  </tr>
+</table>
 
-### Frontend Projects
+## 🔐 Kiberhowpsuzlyk
 
-Python-da ýazylan kiberhowpsuzlyk gurallary.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/cyber-security-tools"><img src="https://raw.githubusercontent.com/devonicCEO/cyber-security-tools/main/port-scanner/preview-1.png" alt="cyber-security-tools"></a><br>
+      <a href="https://github.com/devonicCEO/cyber-security-tools"><b>cyber-security-tools</b></a><br>
+      <sub>Port skaneri we rugsat berlen synaglar üçin beýleki gurallar</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/devonicCEO/Devonic-Sentinel"><b>Devonic-Sentinel</b></a><br>
+      <sub>Ulgam we tor maglumatlaryny göni görkezýän terminal paneli</sub>
+    </td>
+  </tr>
+</table>
 
-- [Frontend Projects Repo](https://github.com/devonicCEO/frontend-projects/)
-- [Repo README](https://github.com/devonicCEO/frontend-projects#readme)
+## 🚀 Göni demolar
 
+- [Recipe Single Page](https://fp-recipe-single-1445c.web.app/)
+- [Results Summary](https://fp-results-summary.web.app/)
+- [Social Links Profile](https://fp-social-links-1445c.web.app/)
+- [Static Portfolio](https://fp-statik-portfolio-1445c.web.app/)
+- [FAQ Accordion](https://faq-acardion.web.app/)
 
-### Cyber Security Tools Projects
-
-Flutter/Dart ile yapılmış mobil uygulamalar.
-
-- [Cyber Security Tools Projects Repo](https://github.com/devonicCEO/cyber-security-tools)
-- [Repo README](https://github.com/devonicCEO/cyber-security-tools#readme)
-
-### Python Projects
-
-Python ile yazılmış projeleri burada bulabilirsiniz.
-
-- [iOS Apps Repo](https://github.com/devonicCEO/Python-Projects)
-- [Repo README](https://github.com/devonicCEO/Python-Projects#readme)
-
-<!-- ### Beýleki repolar -->
-
-<!-- - [Design Systems Repo](https://github.com/YOUR-USERNAME/design-systems) -->
-<!-- - [Experiment Lab Repo](https://github.com/YOUR-USERNAME/experiment-lab) -->
+<p align="center"><a href="https://github.com/devonicCEO">Ähli işlerimi profilimde görüň →</a></p>
